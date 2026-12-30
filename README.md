@@ -5,7 +5,7 @@ Free lite agent skills (SKILL.md format, works with Claude Code / Cursor / Codex
 Install:
 
 ```bash
-npx skills add <owner>/skills
+npx skills add jaxyin8-cell/skills
 ```
 
 | Skill | What it does | Full version |
